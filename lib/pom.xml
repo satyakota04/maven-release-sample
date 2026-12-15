@@ -1,0 +1,5 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent><groupId>io.harness.sample</groupId><artifactId>maven-release-sample</artifactId><version>1.0.0-SNAPSHOT</version></parent>
+  <artifactId>lib</artifactId>
+</project>
